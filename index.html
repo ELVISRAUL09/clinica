@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Meta Tags Esenciales para SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clínica Veterinaria de confianza en República Dominicana. Ofrecemos consultas generales, cirugías y peluquería para tu mascota.">
+    <meta name="keywords" content="veterinaria, mascotas, consultas veterinarias, cirugías, peluquería canina, República Dominicana">
+    <meta name="author" content="Clínica Veterinaria">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph para Redes Sociales -->
+    <meta property="og:title" content="Clínica Veterinaria - Cuidamos a tu Mascota">
+    <meta property="og:description" content="Los mejores servicios veterinarios en República Dominicana">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1583337130417-3346a1be7dee">
+    
+    <title>Clínica Veterinaria - Cuidamos a tu Mascota 🐾</title>
+    
+    <!-- Bootstrap 5.3.0 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6.0 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navegación Fija Superior -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">
+                <i class="fas fa-paw"></i> Clínica Veterinaria
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#equipo">Equipo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonios">Testimonios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee" alt="Clínica Veterinaria">
+            <div class="hero-overlay">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="display-3 fw-bold">🐾 Cuidamos a tu Mascota como Familia 🐾</h1>
+                        <p class="lead">Servicios veterinarios de calidad con profesionales experimentados y tecnología de vanguardia. Tu mascota merece lo mejor.</p>
+                        <a href="#contacto" class="btn btn-cta btn-lg">
+                            <i class="fas fa-calendar-check"></i> Agendar Cita Ahora
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <p class="section-subtitle">Atención integral para el bienestar de tu mascota</p>
+            </div>
+            <div class="row g-4">
+                <!-- Card Consulta General -->
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="https://purina.com.do/sites/default/files/2022-10/purina-consulta-veterinaria-para-mascotas-lo-que-debes-saber.jpg" alt="Consulta General">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-stethoscope"></i>
+                            </div>
+                            <h3>Consulta General</h3>
+                            <p>Revisión completa del estado de salud de tu mascota con diagnósticos precisos y tratamientos efectivos.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card Cirugías -->
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="https://holavet.com.ar/wp-content/uploads/2022/04/close-up-on-veterinarian-taking-care-of-pet-1.webp" alt="Cirugías">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-hand-holding-medical"></i>
+                            </div>
+                            <h3>Cirugías</h3>
+                            <p>Procedimientos quirúrgicos especializados con equipos modernos y protocolos de seguridad veterinaria.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card Peluquería -->
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="https://neozoo.com.ar/wp-content/uploads/2023/06/Iconos-e-imagenes-09.png" alt="Peluquería">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-cut"></i>
+                            </div>
+                            <h3>Peluquería</h3>
+                            <p>Servicios de estética y belleza canina con productos de calidad para mantener a tu mascota impecable.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Equipo -->
+    <section id="equipo" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Nuestro Equipo</h2>
+                <p class="section-subtitle">Profesionales dedicados al cuidado de tu mascota</p>
+            </div>
+            <div class="row g-4">
+                <!-- Veterinario 1 -->
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Dra. Ana López">
+                        </div>
+                        <div class="team-content">
+                            <h3>Dra. Ana López</h3>
+                            <p class="team-specialty">Especialista en Medicina Interna</p>
+                            <p class="team-description">Más de 10 años de experiencia en diagnóstico y tratamiento de enfermedades complejas en mascotas.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Veterinario 2 -->
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Dr. Carlos Méndez">
+                        </div>
+                        <div class="team-content">
+                            <h3>Dr. Carlos Méndez</h3>
+                            <p class="team-specialty">Cirujano Veterinario</p>
+                            <p class="team-description">Experto en procedimientos quirúrgicos avanzados con certificaciones internacionales en cirugía.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Veterinario 3 -->
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Dra. Laura Gómez">
+                        </div>
+                        <div class="team-content">
+                            <h3>Dra. Laura Gómez</h3>
+                            <p class="team-specialty">Especialista en Dermatología</p>
+                            <p class="team-description">Dedicada al cuidado de la piel y pelaje de las mascotas con tratamientos innovadores.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Testimonios -->
+    <section id="testimonios" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+                <p class="section-subtitle">Testimonios reales de familias satisfechas</p>
+            </div>
+            
+            <!-- Controles del Carrusel -->
+            <div class="carousel-controls-wrapper">
+                <button class="carousel-control-custom prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-control-custom next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Carrusel de Testimonios -->
+            <div class="testimonials-carousel" id="testimonialsCarousel">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <!-- Testimonio 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-image-wrapper">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="María Rodríguez" class="testimonial-image">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">Excelente atención! 😊 Mi perro Max se recuperó increíblemente después de su cirugía. El equipo es muy profesional.</p>
+                            <h4 class="testimonial-name">María Rodríguez</h4>
+                            <p class="testimonial-pet">🐕 Dueña de Max</p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-image-wrapper">
+                            <img src="https://randomuser.me/api/portraits/men/42.jpg" alt="Juan Pérez" class="testimonial-image">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">La mejor clínica veterinaria! 🌟 Siempre cuidan a mi gata Luna con mucho cariño y dedicación. Totalmente recomendado.</p>
+                            <h4 class="testimonial-name">Juan Pérez</h4>
+                            <p class="testimonial-pet">🐈 Dueño de Luna</p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-image-wrapper">
+                            <img src="https://randomuser.me/api/portraits/women/55.jpg" alt="Carmen Santos" class="testimonial-image">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">Servicio impecable! 💯 Los doctores son muy atentos y explican todo con claridad. Mi Bobby está feliz.</p>
+                            <h4 class="testimonial-name">Carmen Santos</h4>
+                            <p class="testimonial-pet">🦮 Dueña de Bobby</p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 4 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-image-wrapper">
+                            <img src="https://randomuser.me/api/portraits/men/18.jpg" alt="Roberto Díaz" class="testimonial-image">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">Profesionales de primera! 👍 Atendieron a mi perro Rocky de emergencia y salvaron su vida. Eternamente agradecido.</p>
+                            <h4 class="testimonial-name">Roberto Díaz</h4>
+                            <p class="testimonial-pet">🐕‍🦺 Dueño de Rocky</p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 5 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-image-wrapper">
+                            <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Lucía Fernández" class="testimonial-image">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">Muy buena experiencia! ❤️ El servicio de peluquería dejó a mi Toby hermoso. Volveremos sin duda.</p>
+                            <h4 class="testimonial-name">Lucía Fernández</h4>
+                            <p class="testimonial-pet">🐩 Dueña de Toby</p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 6 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-image-wrapper">
+                            <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Miguel Ángel" class="testimonial-image">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">Increíble atención! 🎉 Mi conejo Coco recibió el mejor tratamiento. Personal muy capacitado y amable.</p>
+                            <h4 class="testimonial-name">Miguel Ángel</h4>
+                            <p class="testimonial-pet">🐰 Dueño de Coco</p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 7 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-image-wrapper">
+                            <img src="https://randomuser.me/api/portraits/women/8.jpg" alt="Patricia Gómez" class="testimonial-image">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">100% recomendado! ✨ Mis tres gatos están siempre bien cuidados. Precios justos y excelente servicio.</p>
+                            <h4 class="testimonial-name">Patricia Gómez</h4>
+                            <p class="testimonial-pet">🐱 Dueña de Mimi, Tom y Nala</p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 8 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-image-wrapper">
+                            <img src="https://randomuser.me/api/portraits/men/28.jpg" alt="Fernando López" class="testimonial-image">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">Súper satisfecho! 🙌 La Dra. Ana es excepcional. Mi perro Simba se ve y siente mucho mejor.</p>
+                            <h4 class="testimonial-name">Fernando López</h4>
+                            <p class="testimonial-pet">🐕 Dueño de Simba</p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 9 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-image-wrapper">
+                            <img src="https://randomuser.me/api/portraits/women/47.jpg" alt="Elena Martínez" class="testimonial-image">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">Maravilloso! 💖 Instalaciones limpias, personal cordial y precios accesibles. Mi Bella está encantada.</p>
+                            <h4 class="testimonial-name">Elena Martínez</h4>
+                            <p class="testimonial-pet">🐕‍🦺 Dueña de Bella</p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 10 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-image-wrapper">
+                            <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="José Ramírez" class="testimonial-image">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">La mejor decisión! 🏆 Confío plenamente en este equipo. Mi pastor alemán Zeus está en las mejores manos.</p>
+                            <h4 class="testimonial-name">José Ramírez</h4>
+                            <p class="testimonial-pet">🐕 Dueño de Zeus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Contáctanos</h2>
+                <p class="section-subtitle">Estamos listos para atender a tu mascota</p>
+            </div>
+            <div class="row g-4">
+                <!-- Tarjeta de Contacto -->
+                <div class="col-lg-5">
+                    <div class="contact-card">
+                        <div class="contact-phone">
+                            <i class="fas fa-phone-alt"></i>
+                            <h3>Llámanos Ahora</h3>
+                            <a href="tel:+18095551234" class="phone-number">(809) 555-1234</a>
+                        </div>
+                        <div class="whatsapp-button-wrapper">
+                            <a href="https://wa.me/18095551234" class="btn btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Escribir por WhatsApp
+                            </a>
+                        </div>
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Dirección</h4>
+                                    <p>Av. Winston Churchill #1234<br>Santo Domingo, República Dominicana</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Horarios</h4>
+                                    <p>Lunes a Viernes: 8:00 AM - 6:00 PM<br>Sábados: 9:00 AM - 2:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Formulario de Contacto -->
+                <div class="col-lg-7">
+                    <div class="contact-form-card">
+                        <h3 class="mb-4">Envíanos un Mensaje</h3>
+                        <form id="contactForm" novalidate>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Nombre Completo</label>
+                                <input type="text" class="form-control" id="name" required>
+                                <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Correo Electrónico</label>
+                                <input type="email" class="form-control" id="email" required>
+                                <div class="invalid-feedback">Por favor ingresa un correo válido.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                                <div class="invalid-feedback">Por favor escribe tu mensaje.</div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100">
+                                <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Confirmación -->
+    <div class="modal fade" id="confirmModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-check-circle text-success"></i> ¡Mensaje Enviado!
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="success-animation">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <h4>✉️ Tu mensaje ha sido enviado con éxito ✉️</h4>
+                    <p>Gracias por contactarnos. Nuestro equipo te responderá lo más pronto posible. 🐾</p>
+                    <p class="text-muted mb-0">Te hemos redirigido a tu cliente de correo para completar el envío.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+                        <i class="fas fa-check"></i> Entendido
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-social">
+                    <h4>Síguenos en Redes Sociales</h4>
+                    <div class="social-icons">
+                        <a href="https://facebook.com" target="_blank" class="social-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" class="social-icon">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Winston Churchill #1234, Santo Domingo, RD</p>
+                    <p><i class="fas fa-clock"></i> Lunes a Viernes: 8:00 AM -s 6:00 PM | Sábados: 9:00 AM - 2:00 PM</p>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Clínica Veterinaria. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript Personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>
